@@ -1,6 +1,7 @@
 [
 {"id": "motor", "n": 209, "t": {"ro": "Motor Mercedes 190 SL, 1957", "en": "Mercedes 190 SL engine, 1957", "de": "Motor Mercedes 190 SL, 1957"}, "s": {"ro": "M121, patru cilindri", "en": "M121, four cylinders", "de": "M121, Vierzylinder"}},
 {"id": "v8", "n": 508, "t": {"ro": "Motor Ford V8 351 Windsor, 1969", "en": "Ford 351 Windsor V8 engine, 1969", "de": "Motor Ford V8 351 Windsor, 1969"}, "s": {"ro": "V8 pentru Ford Mustang", "en": "V8 for the Ford Mustang", "de": "V8 für den Ford Mustang"}},
+{"id": "c6", "n": 90, "t": {"ro": "Cutie automată Ford C6", "en": "Ford C6 automatic gearbox", "de": "Automatikgetriebe Ford C6"}, "s": {"ro": "Trei trepte, cu convertizor", "en": "Three speeds, with torque converter", "de": "Drei Gänge, mit Drehmomentwandler"}},
 {"id": "spate", "n": 180, "t": {"ro": "Punte spate Mercedes 190 SL", "en": "Mercedes 190 SL rear axle", "de": "Hinterachse Mercedes 190 SL"}, "s": {"ro": "Punte oscilantă cu diferențial", "en": "Swing axle with differential", "de": "Pendelachse mit Differential"}},
 {"id": "fata", "n": 248, "t": {"ro": "Jug față Mercedes 190 SL", "en": "Mercedes 190 SL front axle", "de": "Vorderachse Mercedes 190 SL"}, "s": {"ro": "Suspensie, pivoți și direcție", "en": "Suspension, king pins and steering", "de": "Aufhängung, Achsschenkel, Lenkung"}},
 {"id": "clima", "n": 48, "t": {"ro": "Cutie de climă Mustang 1967", "en": "Mustang 1967 A/C box", "de": "Klimakasten Mustang 1967"}, "s": {"ro": "Carcasă reproiectată 3D", "en": "Housing redrawn in 3D", "de": "Gehäuse in 3D nachgebaut"}},
