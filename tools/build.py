@@ -385,6 +385,7 @@ def nav(t, solid=False, sub=False, langs=('index.html', 'en.html'), current=''):
     <a href="{p}#servicii">{t['n_serv']}</a>
     <a href="{t['proj_index']}"{pj_on} data-spy="#proiecte">{t['n_work']}</a>
     <a href="{t['cfg_page']}"{cf_on}>{t['n_cfg']}</a>
+    <a href="modele-3d/{'?lang=en' if '-en' in t['cfg_page'] else ''}">{'3D models' if '-en' in t['cfg_page'] else 'Modele 3D'}</a>
     <a href="{p}#proces">{t['n_proc']}</a>
     <a href="{p}#comunitate">{t['n_comm']}</a>
     <a href="{p}#contact">{t['n_contact']}</a>
