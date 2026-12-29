@@ -1,5 +1,6 @@
 [
 {"id": "motor", "n": 209, "t": {"ro": "Motor Mercedes 190 SL, 1957", "en": "Mercedes 190 SL engine, 1957", "de": "Motor Mercedes 190 SL, 1957"}, "s": {"ro": "M121, patru cilindri", "en": "M121, four cylinders", "de": "M121, Vierzylinder"}},
+{"id": "m130", "n": 317, "t": {"ro": "Motor Mercedes 280 SL Pagoda", "en": "Mercedes 280 SL Pagoda engine", "de": "Motor Mercedes 280 SL Pagode"}, "s": {"ro": "M130, șase cilindri, injecție", "en": "M130, six cylinders, fuel injection", "de": "M130, Sechszylinder, Einspritzung"}},
 {"id": "v8", "n": 508, "t": {"ro": "Motor Ford V8 351 Windsor, 1969", "en": "Ford 351 Windsor V8 engine, 1969", "de": "Motor Ford V8 351 Windsor, 1969"}, "s": {"ro": "V8 pentru Ford Mustang", "en": "V8 for the Ford Mustang", "de": "V8 für den Ford Mustang"}},
 {"id": "c6", "n": 90, "t": {"ro": "Cutie automată Ford C6", "en": "Ford C6 automatic gearbox", "de": "Automatikgetriebe Ford C6"}, "s": {"ro": "Trei trepte, cu convertizor", "en": "Three speeds, with torque converter", "de": "Drei Gänge, mit Drehmomentwandler"}},
 {"id": "spate", "n": 180, "t": {"ro": "Punte spate Mercedes 190 SL", "en": "Mercedes 190 SL rear axle", "de": "Hinterachse Mercedes 190 SL"}, "s": {"ro": "Punte oscilantă cu diferențial", "en": "Swing axle with differential", "de": "Pendelachse mit Differential"}},
